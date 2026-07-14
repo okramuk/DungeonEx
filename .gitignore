@@ -1,0 +1,42 @@
+# ====== 1. REGLA PARA FILTRAR CONTENT (SOLO BLUEPRINTS LOGICOS) ======
+# Ignorar absolutamente todo dentro de Content por defecto
+/Content/**
+
+# Excepciones: NO ignores las carpetas (necesario para que Git pueda buscar adentro)
+!/Content/**/
+
+# Excepciones: NO ignores ningún archivo de Blueprint que empiece con BP_
+!/Content/**/BP_*.uasset
+!/Content/**/*.umap
+
+# ====== 2. CARPETAS TEMPORALES DE UNREAL ENGINE ======
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Evitar guardar builds empaquetadas
+/Builds/
+/FinalBuild/
+
+# ====== 3. ARCHIVOS DE CONFIGURACIÓN Y CÓDIGO (INDISPENSABLES) ======
+# Asegurar que se guarden las configuraciones del juego
+!/Config/
+/Config/User*.ini
+/Config/CrashReportClient/
+
+# ====== 4. ARCHIVOS DE IDEs Y ENTORNO ======
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
